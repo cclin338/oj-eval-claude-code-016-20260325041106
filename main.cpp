@@ -81,9 +81,8 @@ public:
 };
 
 int main() {
-    // Remove existing database file to start fresh for each test case
-    // (The problem says file cleanup is handled by judge)
-    remove(DB_FILE.c_str());
+    // Don't remove database file - persistence is required between test cases
+    // File cleanup is handled by judge
 
     SimpleBPT bpt;
 
